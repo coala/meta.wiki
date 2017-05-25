@@ -25,7 +25,7 @@ The top 15 programming languages according to [https://octoverse.github.com/ Git
 |-
 | 11 || Shell || None || ShellCheckBear
 |-
-| 12 || Objective C || ClangBear(Variable Misuse, Syntax) and GNUIndentBear(Formatting) || None?
+| 12 || Objective-C || ClangBear(Variable Misuse, Syntax) and GNUIndentBear(Formatting) || None?
 |-
 | 13 || Scala || None || ScalaLintBear(Formatting, Complexity)
 |-
