@@ -64,3 +64,5 @@ The languages supported by Travis are:
 |-
 | VisualBasic ||  || 
 |}
+
+TODO: Some of these languages are community support only, which should be grouped separately.
