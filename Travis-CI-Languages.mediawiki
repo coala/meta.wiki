@@ -1,0 +1,50 @@
+Travis-CI is a business that relies on knowing which languages to support.
+The languages supported by Travis are:
+
+{|
+! Language !! Can fix !! Can detect
+|-
+| Android ||  || 
+|-
+| C ||  || 
+|-
+| C# ||  || 
+|-
+| C++ ||  || 
+|-
+| Clojure ||  || 
+|-
+| Crystal ||  || 
+|-
+| D ||  || 
+|-
+| Dart ||  || 
+|-
+| Erlang ||  || 
+|-
+| Elixir ||  || 
+|-
+| F# ||  || 
+|-
+| Go ||  || 
+|-
+| Groovy ||  || 
+|-
+| Haskell ||  || 
+|-
+| Haxe ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|-
+|  ||  || 
+|}
