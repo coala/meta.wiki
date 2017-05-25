@@ -34,17 +34,33 @@ The languages supported by Travis are:
 |-
 | Haxe ||  || 
 |-
-|  ||  || 
+| Java ||  || 
 |-
-|  ||  || 
+| JavaScript ||  || 
 |-
-|  ||  || 
+| Julia ||  || 
 |-
-|  ||  || 
+| Objective-C ||  || 
 |-
-|  ||  || 
+| Perl ||  || 
 |-
-|  ||  || 
+| Perl6 ||  || 
 |-
-|  ||  || 
+| Php ||  || 
+|-
+| Python ||  || 
+|-
+| R ||  || 
+|-
+| Ruby ||  || 
+|-
+| Rust ||  || 
+|-
+| Scala ||  || 
+|-
+| SmallTalk ||  || 
+|-
+| Swift ||  || 
+|-
+| VisualBasic ||  || 
 |}
